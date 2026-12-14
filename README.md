@@ -13,4 +13,6 @@
   His next program is toad and hits an inbox near you on may 20 
   Learn how to make it easier at https://classroom.google.com/h/st .
   RSVP by 12/12 and dylan.li@students.aimsk12.org  </p>
-</body>
+
+  <hr>
+  &lt;&lt;&lt;  &copy; Dylan Li  &gt;&gt;&gt;
