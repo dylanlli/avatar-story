@@ -14,5 +14,3 @@
   Learn how to make it easier at https://classroom.google.com/h/st .
   RSVP by 12/12 and dylan.li@students.aimsk12.org  </p>
 </body>
-
-</html>
